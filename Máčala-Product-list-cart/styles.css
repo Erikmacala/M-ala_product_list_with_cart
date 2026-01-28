@@ -1,0 +1,134 @@
+:root{
+    --Rose50: hsl(20, 50%, 98%);
+    --Red: hsl(14, 86%, 42%);
+}
+
+
+body{
+    margin:0;
+    background-color: darkgray;
+}
+
+p{
+    margin:0;
+}
+
+h1{
+    margin:0;
+    margin-bottom: 10px;
+}
+
+h2{
+    margin:0;
+    font-size: 16px;
+    width: 1100%;
+}
+
+h3{
+    font-size: 16px;
+    margin:0;
+    color: #A09691;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.order-confirmation{
+    width:30%;
+    height:50%;
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 5%;
+    background-color: white;
+    padding: 24px;
+    border-radius: 15px;
+}
+
+.first-item{
+    display: flex;
+}
+
+.first-item img{
+    width:50px;
+    height:50px;
+    border-radius: 5px;
+}
+
+.amount{
+    display: flex;
+    color: var(--Red);
+}
+
+.amount-price {
+    display: flex;
+    margin-top: 12px;
+    gap: 10px;
+}
+
+.price{
+    display: flex;
+    color: gray;
+}
+
+.order{
+    background-color: #FCF8F5;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.first-item p{
+    margin-left: 215px;
+    margin-top: 20px;
+}
+
+.summary{
+    font-weight: bold;
+}
+
+.description-order p{
+    margin-left: 0;
+    margin-top: 0;
+}
+
+.description-order {
+    margin-left: 10px;
+}
+
+.special-character{
+    font-size: 10px;
+    margin-top: 4.5px;
+}
+
+.Total-price{
+    display: flex;
+    gap: 305px;
+}
+
+hr{
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.Total-price{
+    width: 140%;
+}
+
+.total{
+    color: gray;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.total-price{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.btn{
+    border: none;
+    background-color: var(--Red);
+    color: white;
+    margin-top: 30px;
+    width: 100%;
+    padding: 16px;
+    border-radius: 50px;
+}
